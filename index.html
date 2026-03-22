@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Policy Navigator Dashboard</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header>
+    <h1>Policy Navigator — 카드 누적 대시보드</h1>
+    <p class="sub">해외 이슈 → MSIT 보도자료 Top3 매칭 → 부서 추천 Top3 (공개 데이터 기반)</p>
+  </header>
+
+  <section class="controls">
+    <label>날짜
+      <select id="date"></select>
+    </label>
+    <label>랭크
+      <select id="rank">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+      </select>
+    </label>
+    <button id="copy">카드 텍스트 복사</button>
+  </section>
+
+  <main class="grid">
+    <div class="card">
+      <h2>1) 해외 이슈</h2>
+      <div id="foreign"></div>
+    </div>
+
+    <div class="card">
+      <h2>2) 국내 근거(MSIT 보도자료 Top3)</h2>
+      <div id="press"></div>
+    </div>
+
+    <div class="card">
+      <h2>3) 담당부서 추천(직제 기반 Top3)</h2>
+      <div id="depts"></div>
+    </div>
+
+    <div class="card full">
+      <h2>4) 오늘의 체크리스트(초안)</h2>
+      <ul id="checklist"></ul>
+    </div>
+
+    <div class="card full">
+      <h2>카드(원문)</h2>
+      <pre id="raw"></pre>
+    </div>
+  </main>
+
+  <footer>
+    <p>Generated from local workspace data. Host via GitHub Pages.</p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
